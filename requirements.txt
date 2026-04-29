@@ -1,0 +1,21 @@
+opencv-python
+moviepy
+ffmpeg-python
+pydub
+numpy
+scipy
+pillow
+pysubs2
+faster-whisper
+scenedetect[opencv]
+librosa
+soundfile
+rich
+pydantic
+pyyaml
+tqdm
+# Optional creative/batch dependencies
+mediapipe
+gradio
+# Optional for GPT Image cover generation
+openai

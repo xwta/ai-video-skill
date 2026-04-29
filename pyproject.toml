@@ -1,0 +1,9 @@
+[project]
+name = "auto-video-skill"
+version = "0.1.0"
+description = "AI-assisted automatic video editing skill for short-form videos"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

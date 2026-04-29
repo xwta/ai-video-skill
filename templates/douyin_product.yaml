@@ -1,0 +1,36 @@
+name: douyin_product
+description: Douyin product-selling template
+platform: douyin
+style: product_selling
+target_duration: 30
+subtitle_template: product_selling
+music_mood: energetic
+effect_intensity: 0.65
+crop_mode: smart_crop
+beat_sync: medium
+cover_style: product_price
+caption_style: viral_product
+rules:
+  hook_first: true
+  remove_fillers: true
+  keep_product_closeups: true
+  add_price_highlight: true
+  add_cta: true
+render:
+  resolution: [1080, 1920]
+  fps: 30
+  video_bitrate: "8M"
+  audio_bitrate: "192k"
+
+cover:
+  mode: ai_enhanced
+  backend: openai_gpt_image
+  model: gpt-image-1.5
+  variants: 3
+  output_size: "1024x1792"
+  style: bold_result
+  title_max_chars: 12
+  content_consistency_required: true
+  min_consistency_score: 0.65
+  draw_text_locally: true
+  fallback_mode: frame_only

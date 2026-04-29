@@ -1,0 +1,64 @@
+platform: douyin
+aspect_ratio: "9:16"
+resolution:
+  width: 1080
+  height: 1920
+fps: 30
+style: dynamic
+target_duration: 30
+
+analysis:
+  scene_detector: adaptive
+  silence_threshold: "-35dB"
+  min_silence_duration: 0.45
+  motion_threshold: 0.02
+  detect_black_frames: true
+  detect_blur: true
+
+cut_strategy:
+  margin_before: 0.18
+  margin_after: 0.24
+  min_clip_duration: 0.45
+  keep_first_hook_seconds: 2.0
+  allow_speedup_silence: true
+  silence_speed: 3.0
+  failed_take_words:
+    - 重来
+    - 说错了
+    - 不要这段
+    - 等一下
+
+subtitle:
+  format:
+    - srt
+    - ass
+  max_chars_per_line: 16
+  max_lines: 1
+  font_size: 72
+  bottom_margin: 180
+  outline: 5
+  highlight_keywords: true
+
+music:
+  mood: auto
+  ducking: true
+  volume_when_speech: 0.15
+  volume_when_no_speech: 0.34
+
+effects:
+  opening_zoom: true
+  transition_flash: true
+  keyword_pop_text: true
+  max_effects_per_30s: 8
+
+pip:
+  enabled: true
+  default_position: top_right
+  use_only_when_helpful: true
+
+export:
+  render_mode: final_compose
+  save_project_file: true
+  save_ffmpeg_command_log: true
+  export_timeline_json: true
+  export_marker_csv: true

@@ -1,0 +1,36 @@
+name: tutorial_step
+description: Step-by-step tutorial template
+platform: youtube_shorts
+style: tutorial
+target_duration: 60
+subtitle_template: tutorial_step
+music_mood: calm
+effect_intensity: 0.40
+crop_mode: blur_background
+beat_sync: low
+cover_style: tutorial_step
+caption_style: tutorial
+rules:
+  hook_first: true
+  remove_fillers: true
+  keep_product_closeups: false
+  add_price_highlight: false
+  add_cta: true
+render:
+  resolution: [1080, 1920]
+  fps: 30
+  video_bitrate: "8M"
+  audio_bitrate: "192k"
+
+cover:
+  mode: ai_enhanced
+  backend: openai_gpt_image
+  model: gpt-image-1.5
+  variants: 3
+  output_size: "1024x1792"
+  style: bold_result
+  title_max_chars: 12
+  content_consistency_required: true
+  min_consistency_score: 0.65
+  draw_text_locally: true
+  fallback_mode: frame_only

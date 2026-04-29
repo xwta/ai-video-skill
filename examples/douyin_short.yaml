@@ -1,0 +1,6 @@
+platform: douyin
+style: dynamic
+target_duration: 30
+language: auto
+music_mood: energetic
+subtitle_style: default

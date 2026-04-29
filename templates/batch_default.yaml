@@ -1,0 +1,36 @@
+name: batch_default
+description: Default automatic batch production template
+platform: douyin
+style: auto
+target_duration: 30
+subtitle_template: douyin_bold
+music_mood: auto
+effect_intensity: 0.45
+crop_mode: smart_crop
+beat_sync: medium
+cover_style: bold_result
+caption_style: viral_general
+rules:
+  hook_first: true
+  remove_fillers: true
+  keep_product_closeups: false
+  add_price_highlight: false
+  add_cta: true
+render:
+  resolution: [1080, 1920]
+  fps: 30
+  video_bitrate: "8M"
+  audio_bitrate: "192k"
+
+cover:
+  mode: ai_enhanced
+  backend: openai_gpt_image
+  model: gpt-image-1.5
+  variants: 3
+  output_size: "1024x1792"
+  style: bold_result
+  title_max_chars: 12
+  content_consistency_required: true
+  min_consistency_score: 0.65
+  draw_text_locally: true
+  fallback_mode: frame_only

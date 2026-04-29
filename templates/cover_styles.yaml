@@ -1,0 +1,60 @@
+bold_result:
+  description: "强结果、大字、强对比，适合抖音/TikTok"
+  title_position: center
+  font_size: 92
+  stroke_width: 6
+  badge: true
+  visual_keywords: [high contrast, bold title, clear subject, energetic composition]
+
+xiaohongshu_clean:
+  description: "干净、高级、留白，适合小红书"
+  title_position: top
+  font_size: 72
+  stroke_width: 3
+  badge: false
+  visual_keywords: [clean layout, soft light, lifestyle, premium]
+
+product_price:
+  description: "突出产品和卖点，适合带货"
+  title_position: bottom
+  font_size: 82
+  stroke_width: 5
+  badge: true
+  visual_keywords: [product focus, selling point, price tag, sharp details]
+
+tutorial_step:
+  description: "步骤感、方法感、教程感"
+  title_position: top
+  font_size: 76
+  stroke_width: 4
+  badge: true
+  visual_keywords: [step by step, UI screenshot, tutorial layout]
+
+dance_energy:
+  description: "动作定格、节奏强、冲击力"
+  title_position: center
+  font_size: 88
+  stroke_width: 6
+  badge: false
+  visual_keywords: [motion freeze, dynamic pose, stage lighting]
+
+before_after:
+  description: "前后对比、结果明确"
+  title_position: top
+  font_size: 80
+  stroke_width: 5
+  badge: true
+  visual_keywords: [before and after, split comparison, result reveal]
+
+cover:
+  mode: ai_enhanced
+  backend: openai_gpt_image
+  model: gpt-image-1.5
+  variants: 3
+  output_size: "1024x1792"
+  style: bold_result
+  title_max_chars: 12
+  content_consistency_required: true
+  min_consistency_score: 0.65
+  draw_text_locally: true
+  fallback_mode: frame_only
